@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632107064230",
+    "project_id": "snackdash-71cd5",
+    "storage_bucket": "snackdash-71cd5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632107064230:android:1d2fa40754573dc18a4d67",
+        "android_client_info": {
+          "package_name": "com.example.groceryapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJxcYRG_ba8CYKRCEPXvWOlfNoAYp2VyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

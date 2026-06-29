@@ -1,0 +1,39 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log Files
+*.log
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# OSX
+.DS_Store
+
+# Misc
+*.class
+*.apk
+*.aab
+*.ap_
+*.dex
+*.zip
+bin/
+gen/
+out/
+
+# Specific large files from the project
+gradle.zip
+grocery-app/gradle.zip
+grocery-app/gradle-8.2/
